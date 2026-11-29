@@ -1,0 +1,17 @@
+output_id,placement,title,active_equations,content_and_axes,stop_rule
+T1,Main table,Policy and evidence map,"A01,A09","P0/P1/P2/P3/P4 rows, effective date, comparator, admitted estimand, excluded claim",No completeness assertion
+T2,Main table,Reference bills and crisis support,"A02,A03",four pilot windows with actual TDCV and basis; annual DESNZ separate panel; EBSS totals and residual separate panel,No adding annualised cap to scheme totals
+T3,Main table,Heating grants and solar VAT,"A04,A05,A12",scheme-year counts and unknown flags; fixed-grant and VAT entitlement/retention examples,Fiscal value only after source cell verified; no quote-to-saving inference
+T4,Main table,Seven EV/petrol price comparisons,"A07,A08,A09","year, model, list price, included grant, net premium, comparator limitation; 2024 Corsa threshold only",No pooling as national sample
+T5,Main table,Financing scenario balance,A15,"year label, sample size, sample R, group mean old/new/difference, residual; annual-valid sensitivity in supplement",No household or tax incidence
+F1,Main figure,Energy benchmarks across crisis,A02,separate panels for DESNZ annual nominal benchmark and four annualised cap points; EPG Oct22 separate point,Do not connect unlike TDCVs as comparable trends
+F2,Main figure,Conditional statutory benefit,"A05,A12",BUS ASHP/GSHP bars and VAT at 0/50/100% retention; separate GBP per eligible installation panels,Not observed average
+F3,Main figure,EV charging-access switching surface,A08,"x public kWh share, y EV energy saving GBP/year; curves standard/rapid × 6200/8900 miles; efficiency bands; zero reference",Snapshot/reference mixture explicit
+F4,Main figure,Legacy generation and new deployment context,"A10,A11",annual CfD MWh and signed GBP separate panels; 89 cohort capacity by present/absent; MCS domestic counts separate if space,No causal interpretation or shared denominator
+F5,Main figure,Charge redesign by area deprivation,A15,x IMD quintile 1–5; y ΔGBP/property per £1/MWh; four NEED years; equal charge vs volumetric; balanced sample,Area deprivation 2025 not income; no tax claim
+S1,Supplement,"All source, policy and equation registers",A01–A17,"D1–D9 + overrides, missing data and version/hash mapping",Historic files retained; active contract prevails
+S2,Supplement,NEED valid and paired consumption,A06,"flags, counts, mean/median and paired changes, gas/electric separate",No extrapolation
+S3,Supplement,"REPD, LCCC, MCS qualification tests","A10,A11","crosswalk, AR4 and VAT negative identification diagnostics",No re-estimation required
+S4,Supplement,B09 wholesale response,A13,APX/NordPool by year plus pooled and matched split; 2024 duplicate sensitivity; approximate intervals,No causal retail conversion
+S5,Supplement,UK income decile spending context,A14,"gross/disposable separately, FYE, £/week and ratios; denominator visible",UK not England
+S6,Supplement,Scenario robustness and accounting,"A03,A05,A08,A12,A15","EBSS residual, VAT eligibility, efficiency/charging endpoints, resale switching value, annual-valid property comparison",No invented probability distributions

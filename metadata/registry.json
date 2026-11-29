@@ -1,0 +1,1210 @@
+[
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_Model_Design_v1_0_Restricted_Freeze_20261116.zip\",\"registers/D2_Policy_Chronology_Register_v1_0.csv\"]",
+    "bytes": "10460",
+    "sha256": "3ec74c5322b2b0efbf5dc8a5a16c41236a3582e43600ea33b3238668010e1bce",
+    "local_path": "sources/3ec74c5322b2b0efbf5dc8a5a16c41236a3582e43600ea33b3238668010e1bce/D2_Policy_Chronology_Register_v1_0.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_Model_Design_v1_0_Restricted_Freeze_20261116.zip\",\"registers/D3_Source_Feasibility_Register_v1_0.csv\"]",
+    "bytes": "19361",
+    "sha256": "77137d0fcd000bde1b34a64da87c109bf2af802ba77dee0dd8c45afed0310105",
+    "local_path": "sources/77137d0fcd000bde1b34a64da87c109bf2af802ba77dee0dd8c45afed0310105/D3_Source_Feasibility_Register_v1_0.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Restricted_Estimand_and_Equation_Contract.csv\"]",
+    "bytes": "3296",
+    "sha256": "3f5d18602091a7b13cef6351057507e125a360528aefc54db290305706a74ae6",
+    "local_path": "sources/3f5d18602091a7b13cef6351057507e125a360528aefc54db290305706a74ae6/V13_Restricted_Estimand_and_Equation_Contract.csv"
+  },
+  {
+    "active_id": "A05",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Restricted_Estimand_and_Equation_Contract.csv\"]",
+    "bytes": "3296",
+    "sha256": "3f5d18602091a7b13cef6351057507e125a360528aefc54db290305706a74ae6",
+    "local_path": "sources/3f5d18602091a7b13cef6351057507e125a360528aefc54db290305706a74ae6/V13_Restricted_Estimand_and_Equation_Contract.csv"
+  },
+  {
+    "active_id": "A16",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Restricted_Estimand_and_Equation_Contract.csv\"]",
+    "bytes": "3296",
+    "sha256": "3f5d18602091a7b13cef6351057507e125a360528aefc54db290305706a74ae6",
+    "local_path": "sources/3f5d18602091a7b13cef6351057507e125a360528aefc54db290305706a74ae6/V13_Restricted_Estimand_and_Equation_Contract.csv"
+  },
+  {
+    "active_id": "A17",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Restricted_Estimand_and_Equation_Contract.csv\"]",
+    "bytes": "3296",
+    "sha256": "3f5d18602091a7b13cef6351057507e125a360528aefc54db290305706a74ae6",
+    "local_path": "sources/3f5d18602091a7b13cef6351057507e125a360528aefc54db290305706a74ae6/V13_Restricted_Estimand_and_Equation_Contract.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Exact_Source_and_Admission_Register.csv\"]",
+    "bytes": "7763",
+    "sha256": "2ad46e1cc14ff80121e275569d8eb86ecc77f49e6db4fa1ce531418fad75804d",
+    "local_path": "sources/2ad46e1cc14ff80121e275569d8eb86ecc77f49e6db4fa1ce531418fad75804d/V13_Exact_Source_and_Admission_Register.csv"
+  },
+  {
+    "active_id": "A05",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Exact_Source_and_Admission_Register.csv\"]",
+    "bytes": "7763",
+    "sha256": "2ad46e1cc14ff80121e275569d8eb86ecc77f49e6db4fa1ce531418fad75804d",
+    "local_path": "sources/2ad46e1cc14ff80121e275569d8eb86ecc77f49e6db4fa1ce531418fad75804d/V13_Exact_Source_and_Admission_Register.csv"
+  },
+  {
+    "active_id": "A16",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Exact_Source_and_Admission_Register.csv\"]",
+    "bytes": "7763",
+    "sha256": "2ad46e1cc14ff80121e275569d8eb86ecc77f49e6db4fa1ce531418fad75804d",
+    "local_path": "sources/2ad46e1cc14ff80121e275569d8eb86ecc77f49e6db4fa1ce531418fad75804d/V13_Exact_Source_and_Admission_Register.csv"
+  },
+  {
+    "active_id": "A17",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Exact_Source_and_Admission_Register.csv\"]",
+    "bytes": "7763",
+    "sha256": "2ad46e1cc14ff80121e275569d8eb86ecc77f49e6db4fa1ce531418fad75804d",
+    "local_path": "sources/2ad46e1cc14ff80121e275569d8eb86ecc77f49e6db4fa1ce531418fad75804d/V13_Exact_Source_and_Admission_Register.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Finite_Next_Data_And_Qualification_Gates.csv\"]",
+    "bytes": "1784",
+    "sha256": "8ab05610a64ea5070e8ef96fc62c255eb9952cdb9d3b8ebb818106be7afedd6d",
+    "local_path": "sources/8ab05610a64ea5070e8ef96fc62c255eb9952cdb9d3b8ebb818106be7afedd6d/V13_Finite_Next_Data_And_Qualification_Gates.csv"
+  },
+  {
+    "active_id": "A05",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Finite_Next_Data_And_Qualification_Gates.csv\"]",
+    "bytes": "1784",
+    "sha256": "8ab05610a64ea5070e8ef96fc62c255eb9952cdb9d3b8ebb818106be7afedd6d",
+    "local_path": "sources/8ab05610a64ea5070e8ef96fc62c255eb9952cdb9d3b8ebb818106be7afedd6d/V13_Finite_Next_Data_And_Qualification_Gates.csv"
+  },
+  {
+    "active_id": "A16",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Finite_Next_Data_And_Qualification_Gates.csv\"]",
+    "bytes": "1784",
+    "sha256": "8ab05610a64ea5070e8ef96fc62c255eb9952cdb9d3b8ebb818106be7afedd6d",
+    "local_path": "sources/8ab05610a64ea5070e8ef96fc62c255eb9952cdb9d3b8ebb818106be7afedd6d/V13_Finite_Next_Data_And_Qualification_Gates.csv"
+  },
+  {
+    "active_id": "A17",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Finite_Next_Data_And_Qualification_Gates.csv\"]",
+    "bytes": "1784",
+    "sha256": "8ab05610a64ea5070e8ef96fc62c255eb9952cdb9d3b8ebb818106be7afedd6d",
+    "local_path": "sources/8ab05610a64ea5070e8ef96fc62c255eb9952cdb9d3b8ebb818106be7afedd6d/V13_Finite_Next_Data_And_Qualification_Gates.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Sourced_Benchmark_And_Validation_Catalogue.csv\"]",
+    "bytes": "904",
+    "sha256": "3044b31f2cdfe304b3dee548a3f4df8c8ab0adadcaceeb6116fceb516b3212c0",
+    "local_path": "sources/3044b31f2cdfe304b3dee548a3f4df8c8ab0adadcaceeb6116fceb516b3212c0/V13_Sourced_Benchmark_And_Validation_Catalogue.csv"
+  },
+  {
+    "active_id": "A05",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Sourced_Benchmark_And_Validation_Catalogue.csv\"]",
+    "bytes": "904",
+    "sha256": "3044b31f2cdfe304b3dee548a3f4df8c8ab0adadcaceeb6116fceb516b3212c0",
+    "local_path": "sources/3044b31f2cdfe304b3dee548a3f4df8c8ab0adadcaceeb6116fceb516b3212c0/V13_Sourced_Benchmark_And_Validation_Catalogue.csv"
+  },
+  {
+    "active_id": "A16",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Sourced_Benchmark_And_Validation_Catalogue.csv\"]",
+    "bytes": "904",
+    "sha256": "3044b31f2cdfe304b3dee548a3f4df8c8ab0adadcaceeb6116fceb516b3212c0",
+    "local_path": "sources/3044b31f2cdfe304b3dee548a3f4df8c8ab0adadcaceeb6116fceb516b3212c0/V13_Sourced_Benchmark_And_Validation_Catalogue.csv"
+  },
+  {
+    "active_id": "A17",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_PreCode_Blocker_Disposition_v1_3_20261116.zip\",\"V13_Sourced_Benchmark_And_Validation_Catalogue.csv\"]",
+    "bytes": "904",
+    "sha256": "3044b31f2cdfe304b3dee548a3f4df8c8ab0adadcaceeb6116fceb516b3212c0",
+    "local_path": "sources/3044b31f2cdfe304b3dee548a3f4df8c8ab0adadcaceeb6116fceb516b3212c0/V13_Sourced_Benchmark_And_Validation_Catalogue.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Policy_and_Retail_Bridge_v1_7_20261116.zip\",\"B09_2020_Policy_Chronology_v1_7.csv\"]",
+    "bytes": "1814",
+    "sha256": "f57fe7e8d09e39566aa0b3eb9673d6131c10a5c1b51a530b5aef1acfb1ffb1c9",
+    "local_path": "sources/f57fe7e8d09e39566aa0b3eb9673d6131c10a5c1b51a530b5aef1acfb1ffb1c9/B09_2020_Policy_Chronology_v1_7.csv"
+  },
+  {
+    "active_id": "A10",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Policy_and_Retail_Bridge_v1_7_20261116.zip\",\"B09_2020_Policy_Chronology_v1_7.csv\"]",
+    "bytes": "1814",
+    "sha256": "f57fe7e8d09e39566aa0b3eb9673d6131c10a5c1b51a530b5aef1acfb1ffb1c9",
+    "local_path": "sources/f57fe7e8d09e39566aa0b3eb9673d6131c10a5c1b51a530b5aef1acfb1ffb1c9/B09_2020_Policy_Chronology_v1_7.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Policy_and_Retail_Bridge_v1_7_20261116.zip\",\"B09_2020_Policy_Chronology_v1_7.csv\"]",
+    "bytes": "1814",
+    "sha256": "f57fe7e8d09e39566aa0b3eb9673d6131c10a5c1b51a530b5aef1acfb1ffb1c9",
+    "local_path": "sources/f57fe7e8d09e39566aa0b3eb9673d6131c10a5c1b51a530b5aef1acfb1ffb1c9/B09_2020_Policy_Chronology_v1_7.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Policy_and_Retail_Bridge_v1_7_20261116.zip\",\"AR4_2023_24_Award_to_REPD_LCCC_Check_v1_7.csv\"]",
+    "bytes": "1529",
+    "sha256": "efddd4792da4bee5df62ed25adbcccf6f9c5ef26dcb71e108548db4af0bda258",
+    "local_path": "sources/efddd4792da4bee5df62ed25adbcccf6f9c5ef26dcb71e108548db4af0bda258/AR4_2023_24_Award_to_REPD_LCCC_Check_v1_7.csv"
+  },
+  {
+    "active_id": "A10",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Policy_and_Retail_Bridge_v1_7_20261116.zip\",\"AR4_2023_24_Award_to_REPD_LCCC_Check_v1_7.csv\"]",
+    "bytes": "1529",
+    "sha256": "efddd4792da4bee5df62ed25adbcccf6f9c5ef26dcb71e108548db4af0bda258",
+    "local_path": "sources/efddd4792da4bee5df62ed25adbcccf6f9c5ef26dcb71e108548db4af0bda258/AR4_2023_24_Award_to_REPD_LCCC_Check_v1_7.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Policy_and_Retail_Bridge_v1_7_20261116.zip\",\"AR4_2023_24_Award_to_REPD_LCCC_Check_v1_7.csv\"]",
+    "bytes": "1529",
+    "sha256": "efddd4792da4bee5df62ed25adbcccf6f9c5ef26dcb71e108548db4af0bda258",
+    "local_path": "sources/efddd4792da4bee5df62ed25adbcccf6f9c5ef26dcb71e108548db4af0bda258/AR4_2023_24_Award_to_REPD_LCCC_Check_v1_7.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Policy_and_Retail_Bridge_v1_7_20261116.zip\",\"LCCC_AR4_Settlement_Year_Check_v1_7.csv\"]",
+    "bytes": "711",
+    "sha256": "a7548fe3d4462cd4d89c633cc1e10f71005b2f17d9078727767bd98741630b8b",
+    "local_path": "sources/a7548fe3d4462cd4d89c633cc1e10f71005b2f17d9078727767bd98741630b8b/LCCC_AR4_Settlement_Year_Check_v1_7.csv"
+  },
+  {
+    "active_id": "A10",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Policy_and_Retail_Bridge_v1_7_20261116.zip\",\"LCCC_AR4_Settlement_Year_Check_v1_7.csv\"]",
+    "bytes": "711",
+    "sha256": "a7548fe3d4462cd4d89c633cc1e10f71005b2f17d9078727767bd98741630b8b",
+    "local_path": "sources/a7548fe3d4462cd4d89c633cc1e10f71005b2f17d9078727767bd98741630b8b/LCCC_AR4_Settlement_Year_Check_v1_7.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Policy_and_Retail_Bridge_v1_7_20261116.zip\",\"LCCC_AR4_Settlement_Year_Check_v1_7.csv\"]",
+    "bytes": "711",
+    "sha256": "a7548fe3d4462cd4d89c633cc1e10f71005b2f17d9078727767bd98741630b8b",
+    "local_path": "sources/a7548fe3d4462cd4d89c633cc1e10f71005b2f17d9078727767bd98741630b8b/LCCC_AR4_Settlement_Year_Check_v1_7.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_VAT_Pricing_Qualification_v2_1_20261118.zip\",\"B09_VAT_Pricing_Qualification_v2_1_20261118/VAT_Legal_Eligibility_Register_v2_1.csv\"]",
+    "bytes": "1755",
+    "sha256": "eb3f9e71508e602a619c17f2e1547d498a401a9547b9162260f5a3fb69f8e50a",
+    "local_path": "sources/eb3f9e71508e602a619c17f2e1547d498a401a9547b9162260f5a3fb69f8e50a/VAT_Legal_Eligibility_Register_v2_1.csv"
+  },
+  {
+    "active_id": "A12",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_VAT_Pricing_Qualification_v2_1_20261118.zip\",\"B09_VAT_Pricing_Qualification_v2_1_20261118/VAT_Legal_Eligibility_Register_v2_1.csv\"]",
+    "bytes": "1755",
+    "sha256": "eb3f9e71508e602a619c17f2e1547d498a401a9547b9162260f5a3fb69f8e50a",
+    "local_path": "sources/eb3f9e71508e602a619c17f2e1547d498a401a9547b9162260f5a3fb69f8e50a/VAT_Legal_Eligibility_Register_v2_1.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_VAT_Pricing_Qualification_v2_1_20261118.zip\",\"B09_VAT_Pricing_Qualification_v2_1_20261118/VAT_Source_Admission_Register_v2_1.csv\"]",
+    "bytes": "3111",
+    "sha256": "e60923b68cbd5695d9483a97d5e8f3a0d4169c1994a402c015e0a61d3fba8d05",
+    "local_path": "sources/e60923b68cbd5695d9483a97d5e8f3a0d4169c1994a402c015e0a61d3fba8d05/VAT_Source_Admission_Register_v2_1.csv"
+  },
+  {
+    "active_id": "A12",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_VAT_Pricing_Qualification_v2_1_20261118.zip\",\"B09_VAT_Pricing_Qualification_v2_1_20261118/VAT_Source_Admission_Register_v2_1.csv\"]",
+    "bytes": "3111",
+    "sha256": "e60923b68cbd5695d9483a97d5e8f3a0d4169c1994a402c015e0a61d3fba8d05",
+    "local_path": "sources/e60923b68cbd5695d9483a97d5e8f3a0d4169c1994a402c015e0a61d3fba8d05/VAT_Source_Admission_Register_v2_1.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_Source_And_Admissibility_Register_v2_2.csv\"]",
+    "bytes": "3440",
+    "sha256": "313cc0665fba02f78beeb491149e89c7358db35fdae79dbade7276f7cff1f0e5",
+    "local_path": "sources/313cc0665fba02f78beeb491149e89c7358db35fdae79dbade7276f7cff1f0e5/B05_Source_And_Admissibility_Register_v2_2.csv"
+  },
+  {
+    "active_id": "A07",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_Source_And_Admissibility_Register_v2_2.csv\"]",
+    "bytes": "3440",
+    "sha256": "313cc0665fba02f78beeb491149e89c7358db35fdae79dbade7276f7cff1f0e5",
+    "local_path": "sources/313cc0665fba02f78beeb491149e89c7358db35fdae79dbade7276f7cff1f0e5/B05_Source_And_Admissibility_Register_v2_2.csv"
+  },
+  {
+    "active_id": "A08",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_Source_And_Admissibility_Register_v2_2.csv\"]",
+    "bytes": "3440",
+    "sha256": "313cc0665fba02f78beeb491149e89c7358db35fdae79dbade7276f7cff1f0e5",
+    "local_path": "sources/313cc0665fba02f78beeb491149e89c7358db35fdae79dbade7276f7cff1f0e5/B05_Source_And_Admissibility_Register_v2_2.csv"
+  },
+  {
+    "active_id": "A09",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_Source_And_Admissibility_Register_v2_2.csv\"]",
+    "bytes": "3440",
+    "sha256": "313cc0665fba02f78beeb491149e89c7358db35fdae79dbade7276f7cff1f0e5",
+    "local_path": "sources/313cc0665fba02f78beeb491149e89c7358db35fdae79dbade7276f7cff1f0e5/B05_Source_And_Admissibility_Register_v2_2.csv"
+  },
+  {
+    "active_id": "A01",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_Historical_Manufacturer_Price_Comparators_v1_5.csv\"]",
+    "bytes": "4202",
+    "sha256": "f240283f9bacd35178fe593735fcabd85b20fdbd1ac953bde1426f34a179845f",
+    "local_path": "sources/f240283f9bacd35178fe593735fcabd85b20fdbd1ac953bde1426f34a179845f/B05_Historical_Manufacturer_Price_Comparators_v1_5.csv"
+  },
+  {
+    "active_id": "A07",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_Historical_Manufacturer_Price_Comparators_v1_5.csv\"]",
+    "bytes": "4202",
+    "sha256": "f240283f9bacd35178fe593735fcabd85b20fdbd1ac953bde1426f34a179845f",
+    "local_path": "sources/f240283f9bacd35178fe593735fcabd85b20fdbd1ac953bde1426f34a179845f/B05_Historical_Manufacturer_Price_Comparators_v1_5.csv"
+  },
+  {
+    "active_id": "A08",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_Historical_Manufacturer_Price_Comparators_v1_5.csv\"]",
+    "bytes": "4202",
+    "sha256": "f240283f9bacd35178fe593735fcabd85b20fdbd1ac953bde1426f34a179845f",
+    "local_path": "sources/f240283f9bacd35178fe593735fcabd85b20fdbd1ac953bde1426f34a179845f/B05_Historical_Manufacturer_Price_Comparators_v1_5.csv"
+  },
+  {
+    "active_id": "A09",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_Historical_Manufacturer_Price_Comparators_v1_5.csv\"]",
+    "bytes": "4202",
+    "sha256": "f240283f9bacd35178fe593735fcabd85b20fdbd1ac953bde1426f34a179845f",
+    "local_path": "sources/f240283f9bacd35178fe593735fcabd85b20fdbd1ac953bde1426f34a179845f/B05_Historical_Manufacturer_Price_Comparators_v1_5.csv"
+  },
+  {
+    "active_id": "A02",
+    "role": "reference",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_2021H1_Ofgem_Validation_v0_9.csv\"]",
+    "bytes": "3407",
+    "sha256": "16a99558fca1a6a8808a7cb8f1a864dba4998ce09f46d931777088548e263412",
+    "local_path": "sources/16a99558fca1a6a8808a7cb8f1a864dba4998ce09f46d931777088548e263412/Household_Incidence_2021H1_Ofgem_Validation_v0_9.csv"
+  },
+  {
+    "active_id": "A02",
+    "role": "reference",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_2022Q4_Reconciliation_v0_8.csv\"]",
+    "bytes": "5027",
+    "sha256": "d2d32315bbd1b5e5fcba2d6ec4fa1cc5058652b2efe50d15bfd1625b7b209ba4",
+    "local_path": "sources/d2d32315bbd1b5e5fcba2d6ec4fa1cc5058652b2efe50d15bfd1625b7b209ba4/Household_Incidence_2022Q4_Reconciliation_v0_8.csv"
+  },
+  {
+    "active_id": "A02",
+    "role": "reference",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Ofgem_2023Q4_2024_Official_Rate_Benchmark.csv\"]",
+    "bytes": "1649",
+    "sha256": "75d15999d27c4b6971b561a27a75054f3038ce51f9873a2c636d766ecc051709",
+    "local_path": "sources/75d15999d27c4b6971b561a27a75054f3038ce51f9873a2c636d766ecc051709/Ofgem_2023Q4_2024_Official_Rate_Benchmark.csv"
+  },
+  {
+    "active_id": "A02",
+    "role": "reference",
+    "chain": "[\"evidence/Household_Incidence_Source_Admission_Blocker_Resolution_v1_1_20261116.zip\",\"Household_Incidence_Blocker_Resolution_v1_1_20261116/DESNZ_Reported_Annual_Bill_Benchmarks_2021_2024_v1_1.csv\"]",
+    "bytes": "1387",
+    "sha256": "9e5f97d24fc170dd9b45565f6cbf890ab84646d3058ec3c0acf6b33acce96ca5",
+    "local_path": "sources/9e5f97d24fc170dd9b45565f6cbf890ab84646d3058ec3c0acf6b33acce96ca5/DESNZ_Reported_Annual_Bill_Benchmarks_2021_2024_v1_1.csv"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/Annex 2 _-_Wholesale_ cost_allowance_methodology_v1.18.xlsx\"]",
+    "bytes": "9305964",
+    "sha256": "6baab3aee560cc5b17c92ce33b57f4778a8253d80f18ac0048e0807a3e707572",
+    "local_path": "sources/6baab3aee560cc5b17c92ce33b57f4778a8253d80f18ac0048e0807a3e707572/Annex 2 _-_Wholesale_ cost_allowance_methodology_v1.18.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/Annex 2 _-_Wholesale_ cost_allowance_methodology_v1.22.xlsx\"]",
+    "bytes": "10062771",
+    "sha256": "571e4729d983b64c1a265dc09929b02161ffb3a0f0cf8fb31e4f462ec6056d3d",
+    "local_path": "sources/571e4729d983b64c1a265dc09929b02161ffb3a0f0cf8fb31e4f462ec6056d3d/Annex 2 _-_Wholesale_ cost_allowance_methodology_v1.22.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/Annex_2_-_wholesale_cost_allowance_methodology_v1.13.xlsx\"]",
+    "bytes": "7946149",
+    "sha256": "64e22123b4b59fa2f33f52c307549b11699ca2fdfa1182435d549e6da8afae61",
+    "local_path": "sources/64e22123b4b59fa2f33f52c307549b11699ca2fdfa1182435d549e6da8afae61/Annex_2_-_wholesale_cost_allowance_methodology_v1.13.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/Annex_4_-_Policy_cost_allowance_methodology_v1.13.xlsx\"]",
+    "bytes": "401044",
+    "sha256": "d21741a87f90a258450a27808c41425c42773674e75b282c5e2062098a6af92b",
+    "local_path": "sources/d21741a87f90a258450a27808c41425c42773674e75b282c5e2062098a6af92b/Annex_4_-_Policy_cost_allowance_methodology_v1.13.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/Annex_4_-_Policy_cost_allowance_methodology_v1.17.xlsx\"]",
+    "bytes": "405250",
+    "sha256": "0eb2b27a0d152471df0ab187ebeb915741c8c7d442f538aaa329122514a85ea6",
+    "local_path": "sources/0eb2b27a0d152471df0ab187ebeb915741c8c7d442f538aaa329122514a85ea6/Annex_4_-_Policy_cost_allowance_methodology_v1.17.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/Annex_4_-_Policy_cost_allowance_methodology_v1.19 (1).xlsx\"]",
+    "bytes": "413711",
+    "sha256": "9fb90eb8d315820aefba2d2237c2f1fb99875fb4ea638917064d544d7f56aca1",
+    "local_path": "sources/9fb90eb8d315820aefba2d2237c2f1fb99875fb4ea638917064d544d7f56aca1/Annex_4_-_Policy_cost_allowance_methodology_v1.19 (1).xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/Annex_9_-_Levelisation_allowance_methodology_and_levelised_cap_levels_v1.3.xlsx\"]",
+    "bytes": "1105267",
+    "sha256": "a5c7f68866ca7991aabe6601239f9101141786ef22be79d79321e5d9ecce7b89",
+    "local_path": "sources/a5c7f68866ca7991aabe6601239f9101141786ef22be79d79321e5d9ecce7b89/Annex_9_-_Levelisation_allowance_methodology_and_levelised_cap_levels_v1.3.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/Default_tariff_cap_level_v1.13.xlsx\"]",
+    "bytes": "1760006",
+    "sha256": "316da7c3b9c49f7481a9e9457c7187b8f6436145402f5f4aa24676cd1b03b18c",
+    "local_path": "sources/316da7c3b9c49f7481a9e9457c7187b8f6436145402f5f4aa24676cd1b03b18c/Default_tariff_cap_level_v1.13.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/Default_tariff_cap_level_v1.19.xlsx\"]",
+    "bytes": "4041312",
+    "sha256": "2bc12e6ef0b1190a305937661c30c27f507be793b871a9225845638f84a74224",
+    "local_path": "sources/2bc12e6ef0b1190a305937661c30c27f507be793b871a9225845638f84a74224/Default_tariff_cap_level_v1.19.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/Default_tariff_cap_level_v1.23.xlsx\"]",
+    "bytes": "4236086",
+    "sha256": "b4aa5e7b1504d706e5297ad525857dde2a586db5a981b79fa63f85b575c8f267",
+    "local_path": "sources/b4aa5e7b1504d706e5297ad525857dde2a586db5a981b79fa63f85b575c8f267/Default_tariff_cap_level_v1.23.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/annex_2_-_wholesale_cost_allowance_methodology_v1.7_data_removed.xlsx\"]",
+    "bytes": "6003244",
+    "sha256": "2a67f77c6be9e6acaf23d0e824fd3cf9c279061e865a2a816f9465c158bf4fab",
+    "local_path": "sources/2a67f77c6be9e6acaf23d0e824fd3cf9c279061e865a2a816f9465c158bf4fab/annex_2_-_wholesale_cost_allowance_methodology_v1.7_data_removed.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/annex_4_-_policy_cost_allowance_methodology_v1.8.xlsx\"]",
+    "bytes": "616761",
+    "sha256": "87cf0dc177c21ac14c28a930aaf6642343cb66ab59cee07ab65794d5fd08843f",
+    "local_path": "sources/87cf0dc177c21ac14c28a930aaf6642343cb66ab59cee07ab65794d5fd08843f/annex_4_-_policy_cost_allowance_methodology_v1.8.xlsx"
+  },
+  {
+    "active_id": "A02",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"02_SOURCE_OFGEM_WORKBOOKS/default_tariff_cap_level_v1.8.xlsx\"]",
+    "bytes": "1632017",
+    "sha256": "9f31405f4978d5ebf10d8f9f865d8830f4368c97512e28eea95ab9c06d5380c7",
+    "local_path": "sources/9f31405f4978d5ebf10d8f9f865d8830f4368c97512e28eea95ab9c06d5380c7/default_tariff_cap_level_v1.8.xlsx"
+  },
+  {
+    "active_id": "A03",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/ebss_gb_final_2024.xlsx\"]",
+    "bytes": "125551",
+    "sha256": "c2c6fa8f5640f5987717b506819d8d24873cba879b9adbfda476b45aa73b9fcb",
+    "local_path": "sources/c2c6fa8f5640f5987717b506819d8d24873cba879b9adbfda476b45aa73b9fcb/ebss_gb_final_2024.xlsx"
+  },
+  {
+    "active_id": "A04",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/bus_report_2024_25.xlsx\"]",
+    "bytes": "347286",
+    "sha256": "882a7e238f8f157ac65340436d0fdad40a14a401c55ff9dd5e1d61bcb323832d",
+    "local_path": "sources/882a7e238f8f157ac65340436d0fdad40a14a401c55ff9dd5e1d61bcb323832d/bus_report_2024_25.xlsx"
+  },
+  {
+    "active_id": "A06",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/need_2026_50k.csv\"]",
+    "bytes": "15085342",
+    "sha256": "5da6b2c1d6c2296f200a3ff3f8e3e05d2141fd40767e51cd5f3c57faa501b50b",
+    "local_path": "sources/5da6b2c1d6c2296f200a3ff3f8e3e05d2141fd40767e51cd5f3c57faa501b50b/need_2026_50k.csv"
+  },
+  {
+    "active_id": "A15",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/need_2026_50k.csv\"]",
+    "bytes": "15085342",
+    "sha256": "5da6b2c1d6c2296f200a3ff3f8e3e05d2141fd40767e51cd5f3c57faa501b50b",
+    "local_path": "sources/5da6b2c1d6c2296f200a3ff3f8e3e05d2141fd40767e51cd5f3c57faa501b50b/need_2026_50k.csv"
+  },
+  {
+    "active_id": "A06",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/need_2026_metadata.ods\"]",
+    "bytes": "100505",
+    "sha256": "1d97e6c535dec8c87e64482a5c7b552a4cb8273e48c13bc171816729f3c377ab",
+    "local_path": "sources/1d97e6c535dec8c87e64482a5c7b552a4cb8273e48c13bc171816729f3c377ab/need_2026_metadata.ods"
+  },
+  {
+    "active_id": "A15",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/need_2026_metadata.ods\"]",
+    "bytes": "100505",
+    "sha256": "1d97e6c535dec8c87e64482a5c7b552a4cb8273e48c13bc171816729f3c377ab",
+    "local_path": "sources/1d97e6c535dec8c87e64482a5c7b552a4cb8273e48c13bc171816729f3c377ab/need_2026_metadata.ods"
+  },
+  {
+    "active_id": "A14",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/ons_income_fye2021.xlsx\"]",
+    "bytes": "504808",
+    "sha256": "b91cf24a3539fb07dbe8268ac2fe973ad808cef24c01ca25d61baa2dc767aaeb",
+    "local_path": "sources/b91cf24a3539fb07dbe8268ac2fe973ad808cef24c01ca25d61baa2dc767aaeb/ons_income_fye2021.xlsx"
+  },
+  {
+    "active_id": "A14",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/ons_income_fye2022.xlsx\"]",
+    "bytes": "513675",
+    "sha256": "8ad476c16061137b7dcd7e79fad54d27d7721c1c6afa49056dfb51eec7cef6a3",
+    "local_path": "sources/8ad476c16061137b7dcd7e79fad54d27d7721c1c6afa49056dfb51eec7cef6a3/ons_income_fye2022.xlsx"
+  },
+  {
+    "active_id": "A14",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/ons_income_fye2023.xlsx\"]",
+    "bytes": "478105",
+    "sha256": "ac638e93fd3845ac03421eaa113969271d0a3d888a520f95e8eba39e1726af2d",
+    "local_path": "sources/ac638e93fd3845ac03421eaa113969271d0a3d888a520f95e8eba39e1726af2d/ons_income_fye2023.xlsx"
+  },
+  {
+    "active_id": "A14",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/ons_income_fye2024.xlsx\"]",
+    "bytes": "252810",
+    "sha256": "f16e4a304552d4cc055acfcee1574e22fe02b57375ca62d91160fcf1cad3cace",
+    "local_path": "sources/f16e4a304552d4cc055acfcee1574e22fe02b57375ca62d91160fcf1cad3cace/ons_income_fye2024.xlsx"
+  },
+  {
+    "active_id": "A03",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"results/EBSS_GB_Administrative_Ledger_v1_2.csv\"]",
+    "bytes": "536",
+    "sha256": "6f9748eed80f80356818b096fca90b95f5806f90fea27ab8ba44e18253365f44",
+    "local_path": "sources/6f9748eed80f80356818b096fca90b95f5806f90fea27ab8ba44e18253365f44/EBSS_GB_Administrative_Ledger_v1_2.csv"
+  },
+  {
+    "active_id": "A03",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"results/EBSS_GB_By_Meter_Type_v1_2.csv\"]",
+    "bytes": "406",
+    "sha256": "23957611f8d32ae352101ce847f52872ece4572b716e7e8127c17a79a452df96",
+    "local_path": "sources/23957611f8d32ae352101ce847f52872ece4572b716e7e8127c17a79a452df96/EBSS_GB_By_Meter_Type_v1_2.csv"
+  },
+  {
+    "active_id": "A04",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"results/BUS_Grant_Quotes_and_Adoption_v1_2.csv\"]",
+    "bytes": "1703",
+    "sha256": "03168b76d273cdcdec030e8a68db1f4b561e2fada9eccca9aa5e557b44aaf95a",
+    "local_path": "sources/03168b76d273cdcdec030e8a68db1f4b561e2fada9eccca9aa5e557b44aaf95a/BUS_Grant_Quotes_and_Adoption_v1_2.csv"
+  },
+  {
+    "active_id": "A04",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_Source_Admission_Blocker_Resolution_v1_1_20261116.zip\",\"Household_Incidence_Blocker_Resolution_v1_1_20261116/Official_Fiscal_and_Usage_Memoranda_v1_1.csv\"]",
+    "bytes": "3471",
+    "sha256": "1a197785fd03b3e466027868e1d764695a2ccf442291ecfadd2aae9f7c556607",
+    "local_path": "sources/1a197785fd03b3e466027868e1d764695a2ccf442291ecfadd2aae9f7c556607/Official_Fiscal_and_Usage_Memoranda_v1_1.csv"
+  },
+  {
+    "active_id": "A06",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"results/NEED_50k_Annual_Valid_Sample_Descriptives_v1_2.csv\"]",
+    "bytes": "1133",
+    "sha256": "ecb88b33ba5ca5787728c0428f9dccc2c2924e57b936b4fc2bb18671140fbb6b",
+    "local_path": "sources/ecb88b33ba5ca5787728c0428f9dccc2c2924e57b936b4fc2bb18671140fbb6b/NEED_50k_Annual_Valid_Sample_Descriptives_v1_2.csv"
+  },
+  {
+    "active_id": "A06",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"results/NEED_Paired_2021_2024_Sample_Change_v1_2.csv\"]",
+    "bytes": "325",
+    "sha256": "360cc8b8b112e276f36e73b6511f35e32ef2863666a800075b3635eb4c338a75",
+    "local_path": "sources/360cc8b8b112e276f36e73b6511f35e32ef2863666a800075b3635eb4c338a75/NEED_Paired_2021_2024_Sample_Change_v1_2.csv"
+  },
+  {
+    "active_id": "A08",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_2024_Charging_Mix_And_Residual_Thresholds_v2_2.csv\"]",
+    "bytes": "2769",
+    "sha256": "2b669aae5ef25fdc37f1179c51cea43ece9ea44fa544e40d763995216b4b89f8",
+    "local_path": "sources/2b669aae5ef25fdc37f1179c51cea43ece9ea44fa544e40d763995216b4b89f8/B05_2024_Charging_Mix_And_Residual_Thresholds_v2_2.csv"
+  },
+  {
+    "active_id": "A08",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_Original_Energy_Breakeven_v1_5.csv\"]",
+    "bytes": "1454",
+    "sha256": "bff344ca786ae29a27c13384c60da56f5605e2371b9a47a6c4c26ce7522982d4",
+    "local_path": "sources/bff344ca786ae29a27c13384c60da56f5605e2371b9a47a6c4c26ce7522982d4/B05_Original_Energy_Breakeven_v1_5.csv"
+  },
+  {
+    "active_id": "A08",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"raw_external.zip\",\"raw_external/nts_2024_tables.zip\",\"nts0901.xlsx\"]",
+    "bytes": "150182",
+    "sha256": "703c50c55359e5669b0951cbe0dc068b8e5130b1e4377c266806b278c7a67ce1",
+    "local_path": "sources/703c50c55359e5669b0951cbe0dc068b8e5130b1e4377c266806b278c7a67ce1/nts0901.xlsx"
+  },
+  {
+    "active_id": "A08",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"results/NTS_England_Mileage_by_Fuel_2021_2024_v1_2.csv\"]",
+    "bytes": "2580",
+    "sha256": "153c7295a6437352ae17b7773a78c305fec7d424d0298b108b4c69f8a29c4aae",
+    "local_path": "sources/153c7295a6437352ae17b7773a78c305fec7d424d0298b108b4c69f8a29c4aae/NTS_England_Mileage_by_Fuel_2021_2024_v1_2.csv"
+  },
+  {
+    "active_id": "A09",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B05B09_Qualification_Stage1_v1_5_20261116.zip\",\"B05_Seven_Historical_Price_Comparators_v1_5.csv\"]",
+    "bytes": "4202",
+    "sha256": "f240283f9bacd35178fe593735fcabd85b20fdbd1ac953bde1426f34a179845f",
+    "local_path": "sources/f240283f9bacd35178fe593735fcabd85b20fdbd1ac953bde1426f34a179845f/B05_Seven_Historical_Price_Comparators_v1_5.csv"
+  },
+  {
+    "active_id": "A10",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"03_SOURCE_LCCC/actual_cfd_generation_and_avoided_ghg_emissions.csv\"]",
+    "bytes": "20795451",
+    "sha256": "45c5ca6cf7379b0bece5d01ea8e61412812586cc87e0e746ab64ac23c2ee1ec9",
+    "local_path": "sources/45c5ca6cf7379b0bece5d01ea8e61412812586cc87e0e746ab64ac23c2ee1ec9/actual_cfd_generation_and_avoided_ghg_emissions.csv"
+  },
+  {
+    "active_id": "A10",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"03_SOURCE_LCCC/actual-cfd-generation-and-avoided-ghg-emissions-data-type-definitions.csv\"]",
+    "bytes": "454",
+    "sha256": "13e075789618fc83c2809a26c9a6c8a56b036f8377a503d310a4a292b537a5eb",
+    "local_path": "sources/13e075789618fc83c2809a26c9a6c8a56b036f8377a503d310a4a292b537a5eb/actual-cfd-generation-and-avoided-ghg-emissions-data-type-definitions.csv"
+  },
+  {
+    "active_id": "A10",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_LCCC_Attribution_2021_2024_v1_0.csv\"]",
+    "bytes": "6965",
+    "sha256": "5723025319b6d6d7a9e4f0818d4369435aa4dc90e81857153e86667d1fcfae3b",
+    "local_path": "sources/5723025319b6d6d7a9e4f0818d4369435aa4dc90e81857153e86667d1fcfae3b/Household_Incidence_LCCC_Attribution_2021_2024_v1_0.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_LCCC_Attribution_2021_2024_v1_0.csv\"]",
+    "bytes": "6965",
+    "sha256": "5723025319b6d6d7a9e4f0818d4369435aa4dc90e81857153e86667d1fcfae3b",
+    "local_path": "sources/5723025319b6d6d7a9e4f0818d4369435aa4dc90e81857153e86667d1fcfae3b/Household_Incidence_LCCC_Attribution_2021_2024_v1_0.csv"
+  },
+  {
+    "active_id": "A10",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_LCCC_2021_2024_Project_Round_Summary_v0_6.csv\"]",
+    "bytes": "2793",
+    "sha256": "d9c6437b68e4154a1d9d86731c306bf5016f09ac3a6826c6b84373717702ceeb",
+    "local_path": "sources/d9c6437b68e4154a1d9d86731c306bf5016f09ac3a6826c6b84373717702ceeb/Household_Incidence_LCCC_2021_2024_Project_Round_Summary_v0_6.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_LCCC_2021_2024_Project_Round_Summary_v0_6.csv\"]",
+    "bytes": "2793",
+    "sha256": "d9c6437b68e4154a1d9d86731c306bf5016f09ac3a6826c6b84373717702ceeb",
+    "local_path": "sources/d9c6437b68e4154a1d9d86731c306bf5016f09ac3a6826c6b84373717702ceeb/Household_Incidence_LCCC_2021_2024_Project_Round_Summary_v0_6.csv"
+  },
+  {
+    "active_id": "A10",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_LCCC_REPD_CfD_Unit_Crosswalk_v1_3.csv\"]",
+    "bytes": "19290",
+    "sha256": "5458326e88d6a31ef4fd095a814305b24513a153de056a5924b6781533521cc5",
+    "local_path": "sources/5458326e88d6a31ef4fd095a814305b24513a153de056a5924b6781533521cc5/Household_Incidence_LCCC_REPD_CfD_Unit_Crosswalk_v1_3.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_LCCC_REPD_CfD_Unit_Crosswalk_v1_3.csv\"]",
+    "bytes": "19290",
+    "sha256": "5458326e88d6a31ef4fd095a814305b24513a153de056a5924b6781533521cc5",
+    "local_path": "sources/5458326e88d6a31ef4fd095a814305b24513a153de056a5924b6781533521cc5/Household_Incidence_LCCC_REPD_CfD_Unit_Crosswalk_v1_3.csv"
+  },
+  {
+    "active_id": "A10",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_LCCC_REPD_Asset_Summary_v1_3.csv\"]",
+    "bytes": "8859",
+    "sha256": "b75259bdf6d307b07e91631cc23f743d5ede4f9c5fb4690c7b729fabc2c921dd",
+    "local_path": "sources/b75259bdf6d307b07e91631cc23f743d5ede4f9c5fb4690c7b729fabc2c921dd/Household_Incidence_LCCC_REPD_Asset_Summary_v1_3.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_LCCC_REPD_Asset_Summary_v1_3.csv\"]",
+    "bytes": "8859",
+    "sha256": "b75259bdf6d307b07e91631cc23f743d5ede4f9c5fb4690c7b729fabc2c921dd",
+    "local_path": "sources/b75259bdf6d307b07e91631cc23f743d5ede4f9c5fb4690c7b729fabc2c921dd/Household_Incidence_LCCC_REPD_Asset_Summary_v1_3.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"04_SOURCE_REPD_DESNZ/REPD Publication Q4 2024.csv\"]",
+    "bytes": "4098932",
+    "sha256": "792dd22867980e9b3f5531a42445baab2704a48426406e37887b805027a52d30",
+    "local_path": "sources/792dd22867980e9b3f5531a42445baab2704a48426406e37887b805027a52d30/REPD Publication Q4 2024.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"04_SOURCE_REPD_DESNZ/REPD_Publication_Q3_2024.csv\"]",
+    "bytes": "3962928",
+    "sha256": "03cccfe96fc02b602ebbc5ed314dd4f6c177fce848c11634111558eaae5431b4",
+    "local_path": "sources/03cccfe96fc02b602ebbc5ed314dd4f6c177fce848c11634111558eaae5431b4/REPD_Publication_Q3_2024.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"04_SOURCE_REPD_DESNZ/renewable-energy-planning-database-september-2020-update.csv\"]",
+    "bytes": "2093111",
+    "sha256": "a7a297cc0b12e10b065c695b299f35a151d4fc9e3d869733470a169e45ae7b71",
+    "local_path": "sources/a7a297cc0b12e10b065c695b299f35a151d4fc9e3d869733470a169e45ae7b71/renewable-energy-planning-database-september-2020-update.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "upstream",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"04_SOURCE_REPD_DESNZ/EIR2026-14726 response.pdf\"]",
+    "bytes": "140450",
+    "sha256": "bd65acee616acc436919d08c3f4202eaf8aacddd7ec93a8039d170998da1d2b1",
+    "local_path": "sources/bd65acee616acc436919d08c3f4202eaf8aacddd7ec93a8039d170998da1d2b1/EIR2026-14726 response.pdf"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/Household_Incidence_REPD_2021_2024_Cohort_Quality_Review_v1_3.csv\"]",
+    "bytes": "27438",
+    "sha256": "8698e69b5e713501a115dfc1dc7d0209d75e2eb229259ad8cd5c25788adfc60b",
+    "local_path": "sources/8698e69b5e713501a115dfc1dc7d0209d75e2eb229259ad8cd5c25788adfc60b/Household_Incidence_REPD_2021_2024_Cohort_Quality_Review_v1_3.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/REPD_2020_to_2024Q4_Project_Crosswalk_v1_2.csv\"]",
+    "bytes": "2437905",
+    "sha256": "54b3c09c99787393c903a19c62e26b36d7595a3bb950a5b83abe540615dc0f67",
+    "local_path": "sources/54b3c09c99787393c903a19c62e26b36d7595a3bb950a5b83abe540615dc0f67/REPD_2020_to_2024Q4_Project_Crosswalk_v1_2.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_Complete_Evidence_Handover_v1_5_20261116.zip\",\"06_DERIVED_REGISTERS_AND_CHECKS/REPD_2021_2024_Operational_Wind_Solar_1MW_v1_2.csv\"]",
+    "bytes": "20038",
+    "sha256": "51d845d64b114c768c680bdb486fdc2456d814a3ee089573a1aafe83ff308f6d",
+    "local_path": "sources/51d845d64b114c768c680bdb486fdc2456d814a3ee089573a1aafe83ff308f6d/REPD_2021_2024_Operational_Wind_Solar_1MW_v1_2.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/outputs/annual_counts_and_ratios.csv\"]",
+    "bytes": "1485",
+    "sha256": "47ec6be32f1627c4b24a19d6ecf35e9a022d326bddc2e4f16c8ba429e519b819",
+    "local_path": "sources/47ec6be32f1627c4b24a19d6ecf35e9a022d326bddc2e4f16c8ba429e519b819/annual_counts_and_ratios.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/outputs/long_source_panel.csv\"]",
+    "bytes": "151666",
+    "sha256": "df25b37fd1f2940397f1ce11f9b0d3cadcdbf0e279c46d6bf58c39703c121e5f",
+    "local_path": "sources/df25b37fd1f2940397f1ce11f9b0d3cadcdbf0e279c46d6bf58c39703c121e5f/long_source_panel.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/outputs/month_year_reconciliation.csv\"]",
+    "bytes": "2461",
+    "sha256": "069906dc4fe9fc4b7905ca582f4cc2c29ae8abde8692fe89575f4add678d1548",
+    "local_path": "sources/069906dc4fe9fc4b7905ca582f4cc2c29ae8abde8692fe89575f4add678d1548/month_year_reconciliation.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/outputs/country_month_panel.csv\"]",
+    "bytes": "16940",
+    "sha256": "f52ac27b79d4583c4f553465a8b9b6841505ec5306aedbd84b4963d822429a8a",
+    "local_path": "sources/f52ac27b79d4583c4f553465a8b9b6841505ec5306aedbd84b4963d822429a8a/country_month_panel.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/outputs/gb_month_panel.csv\"]",
+    "bytes": "5405",
+    "sha256": "a501ca0e06ecf028ec30f6d81c5b1bab137d5e66101c58452df84809722bfaf3",
+    "local_path": "sources/a501ca0e06ecf028ec30f6d81c5b1bab137d5e66101c58452df84809722bfaf3/gb_month_panel.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/outputs/raw_source_manifest.csv\"]",
+    "bytes": "3717",
+    "sha256": "d58e810789d0d130627e4365428430cd40016568ee77f2095580a3720d860948",
+    "local_path": "sources/d58e810789d0d130627e4365428430cd40016568ee77f2095580a3720d860948/raw_source_manifest.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/outputs/noncausal_sensitivity_models.csv\"]",
+    "bytes": "3063",
+    "sha256": "0d5479a01436481d45eca2b5bd6d38784bb6e59a85718655b39b69d19bc7f11a",
+    "local_path": "sources/0d5479a01436481d45eca2b5bd6d38784bb6e59a85718655b39b69d19bc7f11a/noncausal_sensitivity_models.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/outputs/prepolicy_ratio_slopes.csv\"]",
+    "bytes": "686",
+    "sha256": "2668c1105b8444d3fb86cdd7024ce585e14d8eadf022953d5bdfb2439db39e41",
+    "local_path": "sources/2668c1105b8444d3fb86cdd7024ce585e14d8eadf022953d5bdfb2439db39e41/prepolicy_ratio_slopes.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/outputs/summary.json\"]",
+    "bytes": "828",
+    "sha256": "c3fcab23ae108e597226c22fa272dea090987b1c1d9ad0f83fab78b27fc92bb3",
+    "local_path": "sources/c3fcab23ae108e597226c22fa272dea090987b1c1d9ad0f83fab78b27fc92bb3/summary.json"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121448_England_unspecified.zip\"]",
+    "bytes": "9312",
+    "sha256": "d32eddfc73988f70c111fa8f3a770ed84ce33080f4e1a1185f57696635514986",
+    "local_path": "sources/d32eddfc73988f70c111fa8f3a770ed84ce33080f4e1a1185f57696635514986/MCS_installation_timeline_chart_data_20261118_121448_England_unspecified.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121813_Wales_unspecified.zip\"]",
+    "bytes": "9023",
+    "sha256": "ee9a04e62a84cdfb4373efd53450b44ffa8e23170cd90fd308c96371fedd3e02",
+    "local_path": "sources/ee9a04e62a84cdfb4373efd53450b44ffa8e23170cd90fd308c96371fedd3e02/MCS_installation_timeline_chart_data_20261118_121813_Wales_unspecified.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121615_Scotland_domestic.zip\"]",
+    "bytes": "14200",
+    "sha256": "0d259f8bee5605dd699de945562a9baad1ff2371a51783a9901fafd24404f9eb",
+    "local_path": "sources/0d259f8bee5605dd699de945562a9baad1ff2371a51783a9901fafd24404f9eb/MCS_installation_timeline_chart_data_20261118_121615_Scotland_domestic.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121751_Wales_nondomestic.zip\"]",
+    "bytes": "9979",
+    "sha256": "0718a09836f04b91580d82bf01ff5351a287318edabf2780ee0bdfb2361154ba",
+    "local_path": "sources/0718a09836f04b91580d82bf01ff5351a287318edabf2780ee0bdfb2361154ba/MCS_installation_timeline_chart_data_20261118_121751_Wales_nondomestic.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121641_Scotland_commercial.zip\"]",
+    "bytes": "11630",
+    "sha256": "3c0d540d0c8e71405e974b001041654b54d0940e227731342027c5c147264375",
+    "local_path": "sources/3c0d540d0c8e71405e974b001041654b54d0940e227731342027c5c147264375/MCS_installation_timeline_chart_data_20261118_121641_Scotland_commercial.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121553_Scotland_nondomestic.zip\"]",
+    "bytes": "10280",
+    "sha256": "0ef7eb364a27cb8287e130b6d82ddd9cb651dc345b80ad78929d057697d5ec65",
+    "local_path": "sources/0ef7eb364a27cb8287e130b6d82ddd9cb651dc345b80ad78929d057697d5ec65/MCS_installation_timeline_chart_data_20261118_121553_Scotland_nondomestic.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121310_England_nondomestic.zip\"]",
+    "bytes": "10635",
+    "sha256": "d85ec9a95c1d745265acf97787d60c4dbc16c9a032af0c34c0f12267f691a982",
+    "local_path": "sources/d85ec9a95c1d745265acf97787d60c4dbc16c9a032af0c34c0f12267f691a982/MCS_installation_timeline_chart_data_20261118_121310_England_nondomestic.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121130_England_commercial.zip\"]",
+    "bytes": "3432",
+    "sha256": "ea7f759dbc408af87666c8c11e28b697e03e1b5fc387830d91e723b7a22298f4",
+    "local_path": "sources/ea7f759dbc408af87666c8c11e28b697e03e1b5fc387830d91e723b7a22298f4/MCS_installation_timeline_chart_data_20261118_121130_England_commercial.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121529_Scotland_unspecified.zip\"]",
+    "bytes": "9107",
+    "sha256": "71b2ed050e85c51bfa138161b523adc6200c292ee20414f30802e232599f7211",
+    "local_path": "sources/71b2ed050e85c51bfa138161b523adc6200c292ee20414f30802e232599f7211/MCS_installation_timeline_chart_data_20261118_121529_Scotland_unspecified.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121706_Wales_commercial.zip\"]",
+    "bytes": "11131",
+    "sha256": "d0acae18f7c0226fe3082c34053132adaae8f829ecde14d6bd53444555dd3ef4",
+    "local_path": "sources/d0acae18f7c0226fe3082c34053132adaae8f829ecde14d6bd53444555dd3ef4/MCS_installation_timeline_chart_data_20261118_121706_Wales_commercial.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121729_Wales_domestic.zip\"]",
+    "bytes": "13757",
+    "sha256": "247d4c47b7dd80f0432e1b97e279a05470f581f029e5b745c21389056f6b087c",
+    "local_path": "sources/247d4c47b7dd80f0432e1b97e279a05470f581f029e5b745c21389056f6b087c/MCS_installation_timeline_chart_data_20261118_121729_Wales_domestic.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/input/MCS_installation_timeline_chart_data_20261118_121156_England_domestic.zip\"]",
+    "bytes": "4054",
+    "sha256": "701ed085204aacf4eb7474f836d512610fbc648be711244d1f2df1f2e9ab1358",
+    "local_path": "sources/701ed085204aacf4eb7474f836d512610fbc648be711244d1f2df1f2e9ab1358/MCS_installation_timeline_chart_data_20261118_121156_England_domestic.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_MCS_VAT_Source_and_Identification_v1_9_20261117.zip\",\"MCS_Certified_Solar_Country_Month_2019_2023.csv\"]",
+    "bytes": "45951",
+    "sha256": "22e9142531f067eb2de8472e435c5bb22390b8574527a001d729ae34390f46fe",
+    "local_path": "sources/22e9142531f067eb2de8472e435c5bb22390b8574527a001d729ae34390f46fe/MCS_Certified_Solar_Country_Month_2019_2023.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_MCS_VAT_Source_and_Identification_v1_9_20261117.zip\",\"scientific_decision_v1_9.json\"]",
+    "bytes": "797",
+    "sha256": "06635ad6a06ff68bb0505d43958e22db946f57fe3c604575e27d3e0ca1dd3a45",
+    "local_path": "sources/06635ad6a06ff68bb0505d43958e22db946f57fe3c604575e27d3e0ca1dd3a45/scientific_decision_v1_9.json"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_MCS_VAT_Source_and_Identification_v1_9_20261117.zip\",\"sensitivity_estimates_associational.csv\"]",
+    "bytes": "3631",
+    "sha256": "4f0f79bd6fdc328c5dc14b0d90548a3777433f785c2729656847fb5a01a4bce7",
+    "local_path": "sources/4f0f79bd6fdc328c5dc14b0d90548a3777433f785c2729656847fb5a01a4bce7/sensitivity_estimates_associational.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_MCS_VAT_Source_and_Identification_v1_9_20261117.zip\",\"MCS_to_User_Panel_208_row_check.csv\"]",
+    "bytes": "6071",
+    "sha256": "47e4dc73b493b091355debea4507943549537226ebab3664c2b6043dd8d19649",
+    "local_path": "sources/47e4dc73b493b091355debea4507943549537226ebab3664c2b6043dd8d19649/MCS_to_User_Panel_208_row_check.csv"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_MCS_VAT_Source_and_Identification_v1_9_20261117.zip\",\"source_exports/MCS_installation_timeline_chart_data_20261116_230310_Wales.zip\"]",
+    "bytes": "3154",
+    "sha256": "a3fbeff1b384b9dd8ec28c2197146f119d571d5b7f8957ff33e8b8a0cfc15151",
+    "local_path": "sources/a3fbeff1b384b9dd8ec28c2197146f119d571d5b7f8957ff33e8b8a0cfc15151/MCS_installation_timeline_chart_data_20261116_230310_Wales.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_MCS_VAT_Source_and_Identification_v1_9_20261117.zip\",\"source_exports/MCS_installation_timeline_chart_data_20261116_230207_England.zip\"]",
+    "bytes": "3270",
+    "sha256": "520dd9ea96c9fe4b41405fea27783adb6751ef8186ed85b601b1fe2f21cef746",
+    "local_path": "sources/520dd9ea96c9fe4b41405fea27783adb6751ef8186ed85b601b1fe2f21cef746/MCS_installation_timeline_chart_data_20261116_230207_England.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_MCS_VAT_Source_and_Identification_v1_9_20261117.zip\",\"source_exports/MCS_installation_timeline_chart_data_20261116_230253_Scotland.zip\"]",
+    "bytes": "3162",
+    "sha256": "a0129978298ca46d8be8adc28714cbd33b51234a5aafe5b7a44392e82d8b40dc",
+    "local_path": "sources/a0129978298ca46d8be8adc28714cbd33b51234a5aafe5b7a44392e82d8b40dc/MCS_installation_timeline_chart_data_20261116_230253_Scotland.zip"
+  },
+  {
+    "active_id": "A11",
+    "role": "raw",
+    "chain": "[\"evidence/Household_Incidence_MCS_VAT_Source_and_Identification_v1_9_20261117.zip\",\"source_exports/MCS_installation_timeline_chart_data_20261116_230236_NI.zip\"]",
+    "bytes": "2578",
+    "sha256": "f6c7ccf0d830d00d7e1add118050fb176eb0d7f65b7283d8abb0dc0283ef9bee",
+    "local_path": "sources/f6c7ccf0d830d00d7e1add118050fb176eb0d7f65b7283d8abb0dc0283ef9bee/MCS_installation_timeline_chart_data_20261116_230236_NI.zip"
+  },
+  {
+    "active_id": "A12",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_B09_VAT_Pricing_Qualification_v2_1_20261118.zip\",\"B09_VAT_Pricing_Qualification_v2_1_20261118/VAT_Fixed_Cohort_Illustrative_Scenarios_v2_1.csv\"]",
+    "bytes": "1119",
+    "sha256": "5107a08eb1d36d76db07fa805298bb319d67993000b43ff3577bd212d99d6bdd",
+    "local_path": "sources/5107a08eb1d36d76db07fa805298bb319d67993000b43ff3577bd212d99d6bdd/VAT_Fixed_Cohort_Illustrative_Scenarios_v2_1.csv"
+  },
+  {
+    "active_id": "A13",
+    "role": "import_evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Raw_Audit_and_Matched_Replication_v1_6_20261116.zip\",\"B09_Matched_Sensitivity_Results_v1_6.csv\"]",
+    "bytes": "4027",
+    "sha256": "7065005a704a14a1ad71cedd14caf5aa993a3d416400a8bc5803b8b1a2f610ab",
+    "local_path": "sources/7065005a704a14a1ad71cedd14caf5aa993a3d416400a8bc5803b8b1a2f610ab/B09_Matched_Sensitivity_Results_v1_6.csv"
+  },
+  {
+    "active_id": "A13",
+    "role": "import_evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Raw_Audit_and_Matched_Replication_v1_6_20261116.zip\",\"B09_Raw_Source_Integrity_v1_6.json\"]",
+    "bytes": "809",
+    "sha256": "a7b05cc1b90885074710d154259fefdd674f1ecded6e2e8417912ca72cbc108b",
+    "local_path": "sources/a7b05cc1b90885074710d154259fefdd674f1ecded6e2e8417912ca72cbc108b/B09_Raw_Source_Integrity_v1_6.json"
+  },
+  {
+    "active_id": "A13",
+    "role": "import_evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Raw_Audit_and_Matched_Replication_v1_6_20261116.zip\",\"DEPENDENCIES_AND_VERSION_PIN.txt\"]",
+    "bytes": "239",
+    "sha256": "e9529f8995d3aaa61481d151f1823b5ded76d4a8ad9173002821d9259e36d27e",
+    "local_path": "sources/e9529f8995d3aaa61481d151f1823b5ded76d4a8ad9173002821d9259e36d27e/DEPENDENCIES_AND_VERSION_PIN.txt"
+  },
+  {
+    "active_id": "A13",
+    "role": "import_evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Raw_Audit_and_Matched_Replication_v1_6_20261116.zip\",\"B09_Original_Mac_Results_v1_5.zip\"]",
+    "bytes": "2404",
+    "sha256": "992283d1bbbf9a129e6cbdabc5163e7aad8c013f4cc107a64e3047636d609bc8",
+    "local_path": "sources/992283d1bbbf9a129e6cbdabc5163e7aad8c013f4cc107a64e3047636d609bc8/B09_Original_Mac_Results_v1_5.zip"
+  },
+  {
+    "active_id": "A13",
+    "role": "import_evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Raw_Audit_and_Matched_Replication_v1_6_20261116.zip\",\"README_B09_AUDIT_v1_6.md\"]",
+    "bytes": "6749",
+    "sha256": "7c8153f2909e7fe1ef5734a483a2ff675fc8ee8279b2dae9a418890c46abc810",
+    "local_path": "sources/7c8153f2909e7fe1ef5734a483a2ff675fc8ee8279b2dae9a418890c46abc810/README_B09_AUDIT_v1_6.md"
+  },
+  {
+    "active_id": "A13",
+    "role": "raw",
+    "chain": "[\"evidence/market_impact_renewables.csv.zip\",\"market_impact_renewables.csv\"]",
+    "bytes": "36274447",
+    "sha256": "03ab703f1de4b270cbc0296d9ca6f5a864bd47b651bd6c0785632f2e1c65a397",
+    "local_path": "sources/03ab703f1de4b270cbc0296d9ca6f5a864bd47b651bd6c0785632f2e1c65a397/market_impact_renewables.csv"
+  },
+  {
+    "active_id": "A13",
+    "role": "archived_code_not_executed",
+    "chain": "[\"evidence/Household_Incidence_B05B09_Qualification_Stage1_v1_5_20261116.zip\",\"B09_Independent_Source_And_DML_Runner_v1_5.py\"]",
+    "bytes": "10498",
+    "sha256": "844269fc1b1e44e19d8f92d8b51c64cbd15ce9a45418572054d69535e8b50211",
+    "local_path": "sources/844269fc1b1e44e19d8f92d8b51c64cbd15ce9a45418572054d69535e8b50211/B09_Independent_Source_And_DML_Runner_v1_5.py"
+  },
+  {
+    "active_id": "A13",
+    "role": "import_evidence",
+    "chain": "[\"evidence/B09_local_results.zip\",\"B09_local_results/B09_Source_Preflight.json\"]",
+    "bytes": "1576",
+    "sha256": "7ed7d4d0e6f008ccdaaf47f76c29be795bdfba92f096580447d6003d9fddc5bb",
+    "local_path": "sources/7ed7d4d0e6f008ccdaaf47f76c29be795bdfba92f096580447d6003d9fddc5bb/B09_Source_Preflight.json"
+  },
+  {
+    "active_id": "A13",
+    "role": "import_evidence",
+    "chain": "[\"evidence/B09_local_results.zip\",\"B09_local_results/B09_Estimand_Boundary.txt\"]",
+    "bytes": "175",
+    "sha256": "cbcd2c651d3a8157b1a9d31a31a3b795406a468679b36f117e195e6fc071f734",
+    "local_path": "sources/cbcd2c651d3a8157b1a9d31a31a3b795406a468679b36f117e195e6fc071f734/B09_Estimand_Boundary.txt"
+  },
+  {
+    "active_id": "A13",
+    "role": "import_evidence",
+    "chain": "[\"evidence/B09_local_results.zip\",\"B09_local_results/B09_Independent_Forecast_Response_Estimates.csv\"]",
+    "bytes": "1699",
+    "sha256": "6562d25ee75f2e82c4d272ef4f4ecc40d3d9249200f3f1e043c74bda79116ea9",
+    "local_path": "sources/6562d25ee75f2e82c4d272ef4f4ecc40d3d9249200f3f1e043c74bda79116ea9/B09_Independent_Forecast_Response_Estimates.csv"
+  },
+  {
+    "active_id": "A14",
+    "role": "benchmark",
+    "chain": "[\"evidence/Household_Incidence_External_Source_Admission_v1_2_20261116.zip\",\"results/ONS_LCF_UK_FYE2021_2024_Income_Decile_Expenditure_v1_2.csv\"]",
+    "bytes": "40145",
+    "sha256": "d3c57a0175506ae48ccafa05d5e3a4205d44b50899261f27fbdb34c0d15856a3",
+    "local_path": "sources/d3c57a0175506ae48ccafa05d5e3a4205d44b50899261f27fbdb34c0d15856a3/ONS_LCF_UK_FYE2021_2024_Income_Decile_Expenditure_v1_2.csv"
+  },
+  {
+    "active_id": "A15",
+    "role": "benchmark",
+    "chain": "[\"checks/NEED_sample_financing_witness.csv\"]",
+    "bytes": "5475",
+    "sha256": "4c38d57fcf93ec09b7d1cc2bd95815ab2b93601a0769a77642e581de292883e2",
+    "local_path": "sources/4c38d57fcf93ec09b7d1cc2bd95815ab2b93601a0769a77642e581de292883e2/NEED_sample_financing_witness.csv"
+  },
+  {
+    "active_id": "A17",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_Gate_Decisions_v2_2.csv\"]",
+    "bytes": "1554",
+    "sha256": "ddca7571050268cc2e1814758ecae2d1a2e9c6feab9f5131bd5aef7dccc4537d",
+    "local_path": "sources/ddca7571050268cc2e1814758ecae2d1a2e9c6feab9f5131bd5aef7dccc4537d/B05_Gate_Decisions_v2_2.csv"
+  },
+  {
+    "active_id": "A17",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_Policy_and_Retail_Bridge_v1_7_20261116.zip\",\"FINITE_QUALIFICATION_GATES_v1_7.csv\"]",
+    "bytes": "2182",
+    "sha256": "5ed2c4241ea899cf29b3622a1b3bfc2772a351784235a65ce14963fb0b00cf2c",
+    "local_path": "sources/5ed2c4241ea899cf29b3622a1b3bfc2772a351784235a65ce14963fb0b00cf2c/FINITE_QUALIFICATION_GATES_v1_7.csv"
+  },
+  {
+    "active_id": "A17",
+    "role": "evidence",
+    "chain": "[\"evidence/Household_Incidence_B09_GB_Comparator_Qualification_v2_0_20261118.zip\",\"B09_GB_MCS_Comparator_v2_0_20261118/outputs/summary.json\"]",
+    "bytes": "828",
+    "sha256": "c3fcab23ae108e597226c22fa272dea090987b1c1d9ad0f83fab78b27fc92bb3",
+    "local_path": "sources/c3fcab23ae108e597226c22fa272dea090987b1c1d9ad0f83fab78b27fc92bb3/summary.json"
+  },
+  {
+    "active_id": "A01",
+    "role": "archived_reference_urls_not_raw",
+    "chain": "[\"registers/external_reference_and_novelty_register.csv\"]",
+    "bytes": "3316",
+    "sha256": "0301d14eb355bab53c5f9daf4a597393fb72c8640c97b4daefdb091dfa2aa53e",
+    "local_path": "sources/0301d14eb355bab53c5f9daf4a597393fb72c8640c97b4daefdb091dfa2aa53e/external_reference_and_novelty_register.csv"
+  },
+  {
+    "active_id": "A04",
+    "role": "archived_reference_urls_not_raw",
+    "chain": "[\"registers/external_reference_and_novelty_register.csv\"]",
+    "bytes": "3316",
+    "sha256": "0301d14eb355bab53c5f9daf4a597393fb72c8640c97b4daefdb091dfa2aa53e",
+    "local_path": "sources/0301d14eb355bab53c5f9daf4a597393fb72c8640c97b4daefdb091dfa2aa53e/external_reference_and_novelty_register.csv"
+  },
+  {
+    "active_id": "A05",
+    "role": "archived_reference_urls_not_raw",
+    "chain": "[\"registers/external_reference_and_novelty_register.csv\"]",
+    "bytes": "3316",
+    "sha256": "0301d14eb355bab53c5f9daf4a597393fb72c8640c97b4daefdb091dfa2aa53e",
+    "local_path": "sources/0301d14eb355bab53c5f9daf4a597393fb72c8640c97b4daefdb091dfa2aa53e/external_reference_and_novelty_register.csv"
+  },
+  {
+    "active_id": "A09",
+    "role": "archived_reference_urls_not_raw",
+    "chain": "[\"registers/external_reference_and_novelty_register.csv\"]",
+    "bytes": "3316",
+    "sha256": "0301d14eb355bab53c5f9daf4a597393fb72c8640c97b4daefdb091dfa2aa53e",
+    "local_path": "sources/0301d14eb355bab53c5f9daf4a597393fb72c8640c97b4daefdb091dfa2aa53e/external_reference_and_novelty_register.csv"
+  },
+  {
+    "active_id": "A12",
+    "role": "archived_reference_urls_not_raw",
+    "chain": "[\"registers/external_reference_and_novelty_register.csv\"]",
+    "bytes": "3316",
+    "sha256": "0301d14eb355bab53c5f9daf4a597393fb72c8640c97b4daefdb091dfa2aa53e",
+    "local_path": "sources/0301d14eb355bab53c5f9daf4a597393fb72c8640c97b4daefdb091dfa2aa53e/external_reference_and_novelty_register.csv"
+  },
+  {
+    "active_id": "A04",
+    "role": "controlling_specification",
+    "chain": "[\"Final_Model_Design_Specification_v3_0_20261127.docx\"]",
+    "bytes": "45842",
+    "sha256": "6c4c7aad09418be8a40f890333a2afd16c197e6e0006bd4695bd6301954516fb",
+    "local_path": "sources/6c4c7aad09418be8a40f890333a2afd16c197e6e0006bd4695bd6301954516fb/Final_Model_Design_Specification_v3_0_20261127.docx"
+  },
+  {
+    "active_id": "A05",
+    "role": "controlling_specification",
+    "chain": "[\"registers/active_model_contract.csv\"]",
+    "bytes": "8579",
+    "sha256": "a0d7c2d49dcdf0f4e90ecde8659a151f17d9fd4da7deecea0e86cd14fe6845a3",
+    "local_path": "sources/a0d7c2d49dcdf0f4e90ecde8659a151f17d9fd4da7deecea0e86cd14fe6845a3/active_model_contract.csv"
+  },
+  {
+    "active_id": "A08",
+    "role": "controlling_rule",
+    "chain": "[\"registers/active_model_contract.csv\"]",
+    "bytes": "8579",
+    "sha256": "a0d7c2d49dcdf0f4e90ecde8659a151f17d9fd4da7deecea0e86cd14fe6845a3",
+    "local_path": "sources/a0d7c2d49dcdf0f4e90ecde8659a151f17d9fd4da7deecea0e86cd14fe6845a3/active_model_contract.csv"
+  },
+  {
+    "active_id": "A09",
+    "role": "controlling_rule",
+    "chain": "[\"registers/active_model_contract.csv\"]",
+    "bytes": "8579",
+    "sha256": "a0d7c2d49dcdf0f4e90ecde8659a151f17d9fd4da7deecea0e86cd14fe6845a3",
+    "local_path": "sources/a0d7c2d49dcdf0f4e90ecde8659a151f17d9fd4da7deecea0e86cd14fe6845a3/active_model_contract.csv"
+  },
+  {
+    "active_id": "A08",
+    "role": "archived_input",
+    "chain": "[\"evidence/Household_Incidence_B05_B09_Feasibility_Pilot_v1_4_20261116.zip\",\"Pilot_Input_and_Source_Register_v1_4.csv\"]",
+    "bytes": "2349",
+    "sha256": "0c9ac2b1d21f705218373c1ed695e8dc5b2ce1f079b80203b5123aea89d5bc34",
+    "local_path": "sources/0c9ac2b1d21f705218373c1ed695e8dc5b2ce1f079b80203b5123aea89d5bc34/Pilot_Input_and_Source_Register_v1_4.csv"
+  },
+  {
+    "active_id": "A08",
+    "role": "external_nonadditive_reference",
+    "chain": "[\"evidence/Household_Incidence_B05_Ownership_Qualification_v2_2_20261118.zip\",\"B05_2024_Used_Car_Reference_v2_2.csv\"]",
+    "bytes": "246",
+    "sha256": "f0e813aab1dcc3fd4c2d8c510f361ce3c3abdfccef5593b5fdf0d8be74851cd9",
+    "local_path": "sources/f0e813aab1dcc3fd4c2d8c510f361ce3c3abdfccef5593b5fdf0d8be74851cd9/B05_2024_Used_Car_Reference_v2_2.csv"
+  },
+  {
+    "active_id": "A12",
+    "role": "controlling_rule",
+    "chain": "[\"registers/active_model_contract.csv\"]",
+    "bytes": "8579",
+    "sha256": "a0d7c2d49dcdf0f4e90ecde8659a151f17d9fd4da7deecea0e86cd14fe6845a3",
+    "local_path": "sources/a0d7c2d49dcdf0f4e90ecde8659a151f17d9fd4da7deecea0e86cd14fe6845a3/active_model_contract.csv"
+  }
+]
