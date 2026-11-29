@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+external/
+inputs/
+full_results/
+display_results/
+example_results/
+.venv/
